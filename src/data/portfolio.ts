@@ -144,7 +144,14 @@ export const PERSONAL_INFO = {
   location: 'Quito, Ecuador',
   linkedin: 'https://linkedin.com/in/alexismendozaa',
   github: 'https://github.com/alexismendozaa',
-  cvPath: './CV_Alexis_Mendoza.pdf',
+  cvPath: {
+    es: './CV_Alexis_Mendoza.pdf',
+    en: './Resume_Alexis_Mendoza.pdf',
+  },
+  cvFilename: {
+    es: 'CV_Alexis_Mendoza.pdf',
+    en: 'Resume_Alexis_Mendoza.pdf',
+  },
   portraitPath: './profile-portrait.jpg',
 } as const;
 

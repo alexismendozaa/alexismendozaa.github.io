@@ -126,8 +126,8 @@ export function Contact() {
 
                 <Magnetic strength={0.16}>
                   <a
-                    href={PERSONAL_INFO.cvPath}
-                    download="CV_Alexis_Mendoza.pdf"
+                    href={PERSONAL_INFO.cvPath[lang]}
+                    download={PERSONAL_INFO.cvFilename[lang]}
                     className="inline-flex items-center gap-2 rounded-full border border-[#E0DBD1] bg-[#F2EFE9] px-5 py-3 text-sm font-medium text-[#171614] transition-colors duration-200 hover:border-[#171614]"
                   >
                     <Download className="h-4 w-4 text-[#5C5954]" />
